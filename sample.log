@@ -1,0 +1,13 @@
+2026-12-12 18:01:12 [INFO] Service daemon initialized on port 8080
+2026-12-12 18:02:45 [INFO] Connected to PostgreSQL database pool (max_conn=20)
+2026-12-12 18:04:10 [WARNING] Cache hit ratio dropped below 65%
+2026-12-12 18:05:33 [ERROR] Failed to bind socket on 127.0.0.1:9090: Address already in use
+2026-12-12 18:07:01 [INFO] Scheduled backup job completed in 1.42s
+2026-12-12 18:09:19 [ERROR] Timeout waiting for upstream auth service after 5000ms
+2026-12-12 18:11:44 [WARNING] High memory pressure detected in worker-03
+2026-12-12 18:13:02 [INFO] Healthcheck probe passed (200 OK)
+2026-12-12 18:15:28 [ERROR] Disk write error on /var/log/app/audit.log: No space left on device
+2026-12-12 18:17:50 [INFO] Session cleanup removed 142 expired tokens
+2026-12-12 18:19:11 [WARNING] Slow query detected (840ms): SELECT * FROM events
+2026-12-12 18:21:05 [ERROR] Unhandled exception in packet handler: KeyError 'session_id'
+2026-12-12 18:22:30 [INFO] Worker pool scaled back to 4 threads
