@@ -1,7 +1,7 @@
 import json
 from SystemMonitor import SystemMonitor
-from LogParser import LogParser
-from ReportWriter import ReportWriter
+from Parsers.LogParser import LogParser
+from Writers.ReportWriter import ReportWriter
 
 def main() -> None:
     monitor = SystemMonitor(cpu_threshold=80.0, diskfree_threshold=15.0)
