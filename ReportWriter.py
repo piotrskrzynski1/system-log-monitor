@@ -18,8 +18,6 @@ class ReportWriter:
             "logs": self.parser.parse(),
         }
 
-        print("SYSTEM & LOG HEALTH REPORT")
-        print(json.dumps(report, indent=4))
 
         if save_results:
             selected_path = select_file(
@@ -33,3 +31,6 @@ class ReportWriter:
             if selected_path:
                 with open(selected_path, "w", encoding="utf-8") as f:
                     json.dump(report, f, indent=4)
+        else:
+            print("SYSTEM & LOG HEALTH REPORT")
+            print(json.dumps(report, indent=4))

@@ -8,7 +8,7 @@ def main() -> None:
     parser = LogParser()
 
     report_writer = ReportWriter(monitor,parser)
-    report_writer.write_report()
+    report_writer.write_report(save_results=True)
 
 
 if __name__ == "__main__":
