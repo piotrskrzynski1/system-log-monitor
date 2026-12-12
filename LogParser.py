@@ -1,11 +1,22 @@
 from pathlib import Path
+from protocols import Parser
+from FileUtils import select_file
 
 
-class LogParser:
-    def __init__(self, file_path: str) -> None:
-        self.file_path = Path(file_path)
+class LogParser(Parser):
+    def __init__(self, file_path: str | None = None) -> None:
+        if file_path is None:
+            file_path = select_file(
+                title="Select a Log File",
+                filetypes=[("Log files", "*.log *.txt"), ("All files", "*.*")],
+            )
+
+        self.file_path: Path | None = Path(file_path) if file_path else None
 
     def parse(self) -> dict:
+        if self.file_path is None:
+            return {"error": "No file selected."}
+
         counts = {"INFO": 0, "WARNING": 0, "ERROR": 0}
         errors = []
 
